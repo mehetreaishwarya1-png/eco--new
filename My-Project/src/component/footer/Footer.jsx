@@ -24,7 +24,7 @@ function Footer() {
             </h2>
 
             <p className="leading-7 text-gray-400">
-              We create eco-friendly homes with sustainable designs,
+              We create eco-friendly homes with sustainable hiin  designs,
               energy-efficient solutions, and comfortable living spaces
               for a greener future.
             </p>
